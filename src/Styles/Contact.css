@@ -1,0 +1,168 @@
+/* Contact Section */
+.contact-section {
+  background: linear-gradient(to right, #fffaf3, #fce8e6);
+  padding: 80px 10%;
+}
+
+.contact-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr; /* slightly smaller right column */
+  gap: 40px;
+  align-items: start;
+}
+
+.contact-info h2 {
+  font-size: 2.2rem;
+  color: #b87333;
+  font-weight: 700;
+  animation: fadeIn 1s ease forwards;
+}
+
+.contact-info p {
+  margin: 10px 0 30px;
+  color: #444;
+}
+
+/* Smaller Info Card */
+.info-card {
+  display: flex;
+  align-items: center;
+  margin-bottom: 12px;
+  padding: 6px 10px;
+  border-radius: 8px;
+  background: white;
+  box-shadow: 0 3px 12px rgba(0,0,0,0.06);
+  transition: transform 0.3s ease;
+  line-height: 1.2;
+}
+.info-card:hover {
+  transform: translateY(-4px);
+}
+
+.small-card {
+  max-width: 300px;
+}
+
+.info-card .icon {
+  background: #b87333;
+  color: white;
+  padding: 6px;
+  border-radius: 50%;
+  font-size: 1rem;
+  margin-right: 10px;
+}
+
+.info-card h4 {
+  font-size: 0.95rem;
+  margin-bottom: 2px;
+}
+
+.info-card p {
+  font-size: 0.85rem;
+  margin: 0;
+}
+
+.social-links {
+  margin-top: 20px;
+}
+.social-links a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 10px;
+  background: white;
+  color: #b87333;
+  padding: 10px;
+  border-radius: 50%;
+  transition: all 0.3s ease;
+}
+.social-links a:hover {
+  background: #b87333;
+  color: white;
+  transform: scale(1.15);
+}
+
+/* Contact Form - Reduced Width */
+.contact-form-container {
+  max-width: 500px; /* narrower form */
+}
+
+.contact-form {
+  background: rgba(255,255,255,0.9);
+  padding: 18px 20px;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+  backdrop-filter: blur(8px);
+  animation: fadeInUp 1s ease forwards;
+}
+
+.contact-form h3 {
+  margin-bottom: 15px;
+  font-size: 1.2rem;
+  color: #b87333;
+}
+
+/* Input Fields - Underline Style */
+.input-group {
+  position: relative;
+  margin-bottom: 12px;
+}
+.input-group input,
+.input-group textarea {
+  width: 100%;
+  padding: 6px 0;
+  font-size: 0.95rem;
+  border: none;
+  border-bottom: 2px solid #ccc;
+  background: transparent;
+  outline: none;
+  transition: border-color 0.3s ease;
+}
+.input-group input:focus,
+.input-group textarea:focus {
+  border-color: #b87333;
+}
+.input-group textarea {
+  min-height: 80px;
+  resize: none;
+}
+
+/* Smaller Submit Button */
+.contact-form button {
+  padding: 10px 14px;
+  font-size: 0.9rem;
+}
+
+/* Map Preview - Reduced Width */
+.map-preview {
+  position: relative;
+  max-width: 500px;
+  margin-top: 15px;
+  border-radius: 12px;
+  overflow: hidden;
+  animation: zoomIn 1.2s ease forwards;
+}
+
+.map-preview iframe {
+  width: 100%;
+  height: 180px;
+  border: none;
+  filter: saturate(1.4) contrast(1.1) brightness(1.05);
+}
+
+/* Animations */
+@keyframes fadeIn {
+  0% { opacity: 0; transform: translateY(-20px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+@keyframes fadeInUp {
+  0% { opacity: 0; transform: translateY(20px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+@keyframes zoomIn {
+  0% { transform: scale(0.9); opacity: 0; }
+  100% { transform: scale(1); opacity: 1; }
+}
+
+.animate-left { animation: fadeIn 1s ease forwards; }
+.animate-right { animation: fadeInUp 1s ease forwards; }

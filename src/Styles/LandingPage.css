@@ -1,0 +1,163 @@
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  overflow-x: hidden;
+}
+
+.landing-page {
+  position: relative;
+}
+
+/* Navbar - glassmorphism */
+.navbar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  height: 70px;
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(12px);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 5%;
+  z-index: 1000;
+  border-bottom: 1px solid rgba(255,255,255,0.2);
+  box-sizing: border-box;
+}
+
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 2rem;
+}
+
+.nav-links a {
+  text-decoration: none;
+  font-weight: 500;
+  color: white;
+  transition: 0.3s;
+}
+
+.nav-links a:hover {
+  color: #ffdf6c;
+}
+
+.nav-buttons .btn {
+  padding: 0.5rem 1rem;
+  background: #ff7eb3;
+  color: white;
+  border-radius: 8px;
+  text-decoration: none;
+  margin-left: 1rem;
+  transition: 0.3s;
+}
+
+.nav-buttons .btn:hover {
+  opacity: 0.9;
+}
+
+/* Hero Section */
+.hero-section {
+  height: 100vh;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding-top: 80px;
+}
+
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(10, 10, 10, 0.45);
+  z-index: 0;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 1;
+  text-align: center;
+}
+
+.hero-title {
+  font-size: 3rem;
+  color: white;
+  text-shadow: 0 4px 12px rgba(0,0,0,0.5);
+}
+
+.hero-subtitle {
+  margin-top: 0.5rem;
+  color: #f5f5f5;
+  font-size: 1.2rem;
+}
+
+.hero-btn {
+  display: inline-block;
+  margin-top: 1.5rem;
+  padding: 0.8rem 1.5rem;
+  background: linear-gradient(135deg, #ff7eb3, #ffdf6c);
+  color: white;
+  border-radius: 10px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+  box-shadow: 0 8px 20px rgba(255,126,179,0.4);
+}
+
+.hero-btn:hover {
+  transform: translateY(-3px);
+}
+
+/* Floating 3D Cards */
+.floating-cards {
+  position: relative;
+  display: flex;
+  gap: 1.5rem;
+  margin-top: 3rem;
+  flex-wrap: wrap;
+  justify-content: center;
+  z-index: 1;
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(10px);
+  padding: 1.5rem 2rem;
+  border-radius: 15px;
+  font-weight: 500;
+  font-size: 1.1rem;
+  color: white;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+  transform-style: preserve-3d;
+  transform: perspective(1000px) rotateY(8deg) rotateX(8deg);
+  transition: transform 0.5s ease, box-shadow 0.5s ease;
+  animation: float 3s ease-in-out infinite;
+}
+
+.card:hover {
+  transform: perspective(1000px) rotateY(0deg) rotateX(0deg) scale(1.05);
+  box-shadow: 0 15px 40px rgba(0,0,0,0.5);
+}
+
+@keyframes float {
+  0% { transform: translateY(0) perspective(1000px) rotateY(8deg) rotateX(8deg); }
+  50% { transform: translateY(-10px) perspective(1000px) rotateY(5deg) rotateX(5deg); }
+  100% { transform: translateY(0) perspective(1000px) rotateY(8deg) rotateX(8deg); }
+}
+
+.logo-container {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.logo-img {
+  height: 100px;
+  width: auto;
+}
